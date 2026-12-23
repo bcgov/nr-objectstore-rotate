@@ -1,5 +1,5 @@
 ARG REPO_LOCATION=
-FROM ${REPO_LOCATION}node:24-alpine AS builder
+FROM ${REPO_LOCATION}node:26-alpine AS builder
 
 ### --------------------------------- Install s5cmd
 # Install curl, download and extract s5cmd binary
